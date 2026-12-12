@@ -1,0 +1,338 @@
+[
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 268435456,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 1
+        },
+        "results": {
+            "runtime_sec": 15.733288764953613
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 268435456,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 2
+        },
+        "results": {
+            "runtime_sec": 15.735510349273682
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 268435456,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 3
+        },
+        "results": {
+            "runtime_sec": 16.044954538345337
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 536870912,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 1
+        },
+        "results": {
+            "runtime_sec": 15.52082633972168
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 536870912,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 2
+        },
+        "results": {
+            "runtime_sec": 15.716377019882202
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 536870912,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 3
+        },
+        "results": {
+            "runtime_sec": 15.700501203536987
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 805306368,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 1
+        },
+        "results": {
+            "runtime_sec": 15.711832523345947
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 805306368,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 2
+        },
+        "results": {
+            "runtime_sec": 15.953655242919922
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 805306368,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 3
+        },
+        "results": {
+            "runtime_sec": 15.855923652648926
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 1073741824,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 1
+        },
+        "results": {
+            "runtime_sec": 15.471697330474854
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 1073741824,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 2
+        },
+        "results": {
+            "runtime_sec": 15.426192998886108
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 1073741824,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 3
+        },
+        "results": {
+            "runtime_sec": 15.677977800369263
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 1342177280,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 1
+        },
+        "results": {
+            "runtime_sec": 15.051698446273804
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 1342177280,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 2
+        },
+        "results": {
+            "runtime_sec": 14.61253046989441
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 1342177280,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 3
+        },
+        "results": {
+            "runtime_sec": 14.797868013381958
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 1503238553,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 1
+        },
+        "results": {
+            "runtime_sec": 5.682559490203857
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 1503238553,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 2
+        },
+        "results": {
+            "runtime_sec": 6.133738994598389
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 1503238553,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 3
+        },
+        "results": {
+            "runtime_sec": 5.455459833145142
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 1610612736,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 1
+        },
+        "results": {
+            "runtime_sec": 3.2683005332946777
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 1610612736,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 2
+        },
+        "results": {
+            "runtime_sec": 2.9385154247283936
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 1610612736,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 3
+        },
+        "results": {
+            "runtime_sec": 2.7974345684051514
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 2147483648,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 1
+        },
+        "results": {
+            "runtime_sec": 2.326779365539551
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 2147483648,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 2
+        },
+        "results": {
+            "runtime_sec": 2.296037197113037
+        }
+    },
+    {
+        "config": {
+            "name": "filesearch_benchmark",
+            "cpus": 8,
+            "passes": 10,
+            "cgroup_size": 2147483648,
+            "cgroup_name": "baseline_test",
+            "benchmark": "filesearch",
+            "iteration": 3
+        },
+        "results": {
+            "runtime_sec": 2.3014049530029297
+        }
+    }
+]

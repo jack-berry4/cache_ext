@@ -1,0 +1,7 @@
+Mon 13:51 START a_fs_sizes
+Mon 14:00 OK a_fs_sizes
+Mon 14:00 START b_ycsb_sweep
+Mon 14:43 OK b_ycsb_sweep
+Mon 14:43 START c_twitter_more
+Mon 16:30 OK c_twitter_more
+Mon 16:30 START d_twitter_pct

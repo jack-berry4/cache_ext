@@ -1,0 +1,29 @@
+Dec 07 00:45:58 bizon16GB kernel: smpboot: Booting Node 0 Processor 15 APIC 0xf
+Dec 07 00:45:58 bizon16GB kernel: ACPI: \_SB_.PLTF.C00F: Found 3 idle states
+Dec 07 00:46:08 bizon16GB kernel: Freeing valid folios set
+Dec 07 00:46:08 bizon16GB kernel: general protection fault, probably for non-canonical address 0xdead000000000100: 0000 [#1] PREEMPT SMP NOPTI
+Dec 07 00:46:08 bizon16GB kernel: CPU: 1 PID: 171 Comm: kworker/1:4 Not tainted 6.6.8-cache-ext+ #3
+Dec 07 00:46:08 bizon16GB kernel: Hardware name: ASRock X870 Pro RS/X870 Pro RS, BIOS 3.20 02/21/2025
+Dec 07 00:46:08 bizon16GB kernel: Workqueue: cgroup_destroy css_free_rwork_fn
+Dec 07 00:46:08 bizon16GB kernel: RIP: 0010:__mem_cgroup_free+0x13e/0x170
+Dec 07 00:46:08 bizon16GB kernel: Code: eb e0 48 c7 47 08 00 00 00 00 48 c7 07 00 00 00 00 e8 36 c7 f4 ff 4c 89 e7 4d 85 e4 74 c4 4c 8b 27 48 8b 47 08 48 85 c0 74 e7 <4c> 89 20 4d 85 e4 74 d0 49 89 44 24 08 eb c9 48 c7 c7 10 2e 01 83
+Dec 07 00:46:08 bizon16GB kernel: RSP: 0018:ffffc90000677d98 EFLAGS: 00010286
+Dec 07 00:46:08 bizon16GB kernel: RAX: dead000000000100 RBX: 0000000000000000 RCX: 381da2b2ba2aab00
+Dec 07 00:46:08 bizon16GB kernel: RDX: ffff888f9f6ad440 RSI: 0000000000000000 RDI: ffff88820b62f7a0
+Dec 07 00:46:08 bizon16GB kernel: RBP: ffffc90000677dc8 R08: 0000000000000000 R09: 00000000ffffffff
+Dec 07 00:46:08 bizon16GB kernel: R10: ffffffff82eb6860 R11: 0000000000000ce8 R12: 0000000000000000
+Dec 07 00:46:08 bizon16GB kernel: R13: 00000000000be1d7 R14: ffff888108660000 R15: ffff888108667000
+Dec 07 00:46:08 bizon16GB kernel: FS:  0000000000000000(0000) GS:ffff888f9f680000(0000) knlGS:0000000000000000
+Dec 07 00:46:08 bizon16GB kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 07 00:46:08 bizon16GB kernel: CR2: 00007f141fb451e8 CR3: 0000000006432000 CR4: 0000000000750ee0
+Dec 07 00:46:08 bizon16GB kernel: PKRU: 55555554
+Dec 07 00:46:08 bizon16GB kernel: Call Trace:
+Dec 07 00:46:08 bizon16GB kernel:  <TASK>
+Dec 07 00:46:08 bizon16GB kernel:  ? __die_body+0x6b/0xb0
+Dec 07 00:46:08 bizon16GB kernel:  ? die_addr+0xa5/0xd0
+Dec 07 00:46:08 bizon16GB kernel:  ? exc_general_protection+0x1e1/0x320
+Dec 07 00:46:08 bizon16GB kernel:  ? asm_exc_general_protection+0x27/0x30
+Dec 07 00:46:08 bizon16GB kernel:  ? __mem_cgroup_free+0x13e/0x170
+Dec 07 00:46:08 bizon16GB kernel:  ? __mem_cgroup_free+0xf1/0x170
+Dec 07 00:46:08 bizon16GB kernel:  mem_cgroup_css_free+0xde/0x200
+Dec 07 00:46:08 bizon16GB kernel:  css_free_rwork_fn+0x4f/0x250

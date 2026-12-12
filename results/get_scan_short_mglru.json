@@ -1,0 +1,104 @@
+[
+    {
+        "config": {
+            "name": "leveldb_benchmark",
+            "cpus": 8,
+            "enable_mmap": false,
+            "runtime_seconds": 120,
+            "warmup_runtime_seconds": 30,
+            "benchmark": "mixed_get_scan",
+            "cgroup_size": 10737418240,
+            "cgroup_name": "baseline_test",
+            "fadvise": "",
+            "iteration": 1
+        },
+        "results": {
+            "update_throughput_avg": 0.0,
+            "insert_throughput_avg": 0.0,
+            "read_throughput_avg": 3583.38,
+            "scan_throughput_avg": 104.47,
+            "read_modify_write_throughput_avg": 0.0,
+            "throughput_avg": 3687.86,
+            "update_latency_avg": 0.0,
+            "update_latency_p99": 0.0,
+            "insert_latency_avg": 0.0,
+            "insert_latency_p99": 0.0,
+            "read_latency_avg": 836638.96,
+            "latency_avg": 836638.96,
+            "read_latency_p99": 18713040.35,
+            "latency_p99": 18713040.35,
+            "scan_latency_avg": 9568404.88,
+            "scan_latency_p99": 59400809.34,
+            "read_modify_write_latency_avg": 0.0,
+            "read_modify_write_latency_p99": 0.0
+        }
+    },
+    {
+        "config": {
+            "name": "leveldb_benchmark",
+            "cpus": 8,
+            "enable_mmap": false,
+            "runtime_seconds": 120,
+            "warmup_runtime_seconds": 30,
+            "benchmark": "mixed_get_scan",
+            "cgroup_size": 10737418240,
+            "cgroup_name": "baseline_test",
+            "fadvise": "",
+            "iteration": 2
+        },
+        "results": {
+            "update_throughput_avg": 0.0,
+            "insert_throughput_avg": 0.0,
+            "read_throughput_avg": 3766.52,
+            "scan_throughput_avg": 106.49,
+            "read_modify_write_throughput_avg": 0.0,
+            "throughput_avg": 3873.01,
+            "update_latency_avg": 0.0,
+            "update_latency_p99": 0.0,
+            "insert_latency_avg": 0.0,
+            "insert_latency_p99": 0.0,
+            "read_latency_avg": 795927.24,
+            "latency_avg": 795927.24,
+            "read_latency_p99": 18577782.05,
+            "latency_p99": 18577782.05,
+            "scan_latency_avg": 9389293.01,
+            "scan_latency_p99": 56491789.53,
+            "read_modify_write_latency_avg": 0.0,
+            "read_modify_write_latency_p99": 0.0
+        }
+    },
+    {
+        "config": {
+            "name": "leveldb_benchmark",
+            "cpus": 8,
+            "enable_mmap": false,
+            "runtime_seconds": 120,
+            "warmup_runtime_seconds": 30,
+            "benchmark": "mixed_get_scan",
+            "cgroup_size": 10737418240,
+            "cgroup_name": "baseline_test",
+            "fadvise": "",
+            "iteration": 3
+        },
+        "results": {
+            "update_throughput_avg": 0.0,
+            "insert_throughput_avg": 0.0,
+            "read_throughput_avg": 3585.19,
+            "scan_throughput_avg": 104.5,
+            "read_modify_write_throughput_avg": 0.0,
+            "throughput_avg": 3689.7,
+            "update_latency_avg": 0.0,
+            "update_latency_p99": 0.0,
+            "insert_latency_avg": 0.0,
+            "insert_latency_p99": 0.0,
+            "read_latency_avg": 836240.52,
+            "latency_avg": 836240.52,
+            "read_latency_p99": 18866922.9,
+            "latency_p99": 18866922.9,
+            "scan_latency_avg": 9566497.36,
+            "scan_latency_p99": 60992482.12,
+            "read_modify_write_latency_avg": 0.0,
+            "read_modify_write_latency_p99": 0.0
+        }
+    }
+]

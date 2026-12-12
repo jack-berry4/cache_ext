@@ -1,0 +1,200 @@
+[
+    {
+        "config": {
+            "name": "leveldb_twitter_trace_benchmark",
+            "cpus": 8,
+            "enable_mmap": false,
+            "runtime_seconds": 120,
+            "warmup_runtime_seconds": 30,
+            "benchmark": "twitter_cluster52_bench",
+            "cgroup_size_pct": 10,
+            "cgroup_name": "baseline_test",
+            "iteration": 1
+        },
+        "results": {
+            "update_throughput_avg": 2435.23,
+            "insert_throughput_avg": 7727.15,
+            "read_throughput_avg": 88216.82,
+            "scan_throughput_avg": 0.0,
+            "read_modify_write_throughput_avg": 0.0,
+            "throughput_avg": 98379.2,
+            "update_latency_avg": 0.0,
+            "update_latency_p99": 0.0,
+            "insert_latency_avg": 0.0,
+            "insert_latency_p99": 0.0,
+            "read_latency_avg": 0.0,
+            "latency_avg": 0.0,
+            "read_latency_p99": 0.0,
+            "latency_p99": 0.0,
+            "scan_latency_avg": 0.0,
+            "scan_latency_p99": 0.0,
+            "read_modify_write_latency_avg": 0.0,
+            "read_modify_write_latency_p99": 0.0
+        }
+    },
+    {
+        "config": {
+            "name": "leveldb_twitter_trace_benchmark",
+            "cpus": 8,
+            "enable_mmap": false,
+            "runtime_seconds": 120,
+            "warmup_runtime_seconds": 30,
+            "benchmark": "twitter_cluster52_bench",
+            "cgroup_size_pct": 10,
+            "cgroup_name": "baseline_test",
+            "iteration": 2
+        },
+        "results": {
+            "update_throughput_avg": 3215.6,
+            "insert_throughput_avg": 10192.4,
+            "read_throughput_avg": 116200.03,
+            "scan_throughput_avg": 0.0,
+            "read_modify_write_throughput_avg": 0.0,
+            "throughput_avg": 129608.03,
+            "update_latency_avg": 0.0,
+            "update_latency_p99": 0.0,
+            "insert_latency_avg": 0.0,
+            "insert_latency_p99": 0.0,
+            "read_latency_avg": 0.0,
+            "latency_avg": 0.0,
+            "read_latency_p99": 0.0,
+            "latency_p99": 0.0,
+            "scan_latency_avg": 0.0,
+            "scan_latency_p99": 0.0,
+            "read_modify_write_latency_avg": 0.0,
+            "read_modify_write_latency_p99": 0.0
+        }
+    },
+    {
+        "config": {
+            "name": "leveldb_twitter_trace_benchmark",
+            "cpus": 8,
+            "enable_mmap": false,
+            "runtime_seconds": 120,
+            "warmup_runtime_seconds": 30,
+            "benchmark": "twitter_cluster52_bench",
+            "cgroup_size_pct": 10,
+            "cgroup_name": "baseline_test",
+            "iteration": 3
+        },
+        "results": {
+            "update_throughput_avg": 3280.78,
+            "insert_throughput_avg": 10399.92,
+            "read_throughput_avg": 118572.66,
+            "scan_throughput_avg": 0.0,
+            "read_modify_write_throughput_avg": 0.0,
+            "throughput_avg": 132253.35,
+            "update_latency_avg": 0.0,
+            "update_latency_p99": 0.0,
+            "insert_latency_avg": 0.0,
+            "insert_latency_p99": 0.0,
+            "read_latency_avg": 0.0,
+            "latency_avg": 0.0,
+            "read_latency_p99": 0.0,
+            "latency_p99": 0.0,
+            "scan_latency_avg": 0.0,
+            "scan_latency_p99": 0.0,
+            "read_modify_write_latency_avg": 0.0,
+            "read_modify_write_latency_p99": 0.0
+        }
+    },
+    {
+        "config": {
+            "name": "leveldb_twitter_trace_benchmark",
+            "cpus": 8,
+            "enable_mmap": false,
+            "runtime_seconds": 120,
+            "warmup_runtime_seconds": 30,
+            "benchmark": "twitter_cluster52_bench",
+            "cgroup_size_pct": 10,
+            "cgroup_name": "baseline_test",
+            "iteration": 4
+        },
+        "results": {
+            "update_throughput_avg": 1226.59,
+            "insert_throughput_avg": 3913.12,
+            "read_throughput_avg": 44036.85,
+            "scan_throughput_avg": 0.0,
+            "read_modify_write_throughput_avg": 0.0,
+            "throughput_avg": 49176.55,
+            "update_latency_avg": 0.0,
+            "update_latency_p99": 0.0,
+            "insert_latency_avg": 0.0,
+            "insert_latency_p99": 0.0,
+            "read_latency_avg": 0.0,
+            "latency_avg": 0.0,
+            "read_latency_p99": 0.0,
+            "latency_p99": 0.0,
+            "scan_latency_avg": 0.0,
+            "scan_latency_p99": 0.0,
+            "read_modify_write_latency_avg": 0.0,
+            "read_modify_write_latency_p99": 0.0
+        }
+    },
+    {
+        "config": {
+            "name": "leveldb_twitter_trace_benchmark",
+            "cpus": 8,
+            "enable_mmap": false,
+            "runtime_seconds": 120,
+            "warmup_runtime_seconds": 30,
+            "benchmark": "twitter_cluster52_bench",
+            "cgroup_size_pct": 10,
+            "cgroup_name": "baseline_test",
+            "iteration": 5
+        },
+        "results": {
+            "update_throughput_avg": 1226.18,
+            "insert_throughput_avg": 3909.32,
+            "read_throughput_avg": 44249.51,
+            "scan_throughput_avg": 0.0,
+            "read_modify_write_throughput_avg": 0.0,
+            "throughput_avg": 49385.01,
+            "update_latency_avg": 0.0,
+            "update_latency_p99": 0.0,
+            "insert_latency_avg": 0.0,
+            "insert_latency_p99": 0.0,
+            "read_latency_avg": 0.0,
+            "latency_avg": 0.0,
+            "read_latency_p99": 0.0,
+            "latency_p99": 0.0,
+            "scan_latency_avg": 0.0,
+            "scan_latency_p99": 0.0,
+            "read_modify_write_latency_avg": 0.0,
+            "read_modify_write_latency_p99": 0.0
+        }
+    },
+    {
+        "config": {
+            "name": "leveldb_twitter_trace_benchmark",
+            "cpus": 8,
+            "enable_mmap": false,
+            "runtime_seconds": 120,
+            "warmup_runtime_seconds": 30,
+            "benchmark": "twitter_cluster52_bench",
+            "cgroup_size_pct": 10,
+            "cgroup_name": "baseline_test",
+            "iteration": 6
+        },
+        "results": {
+            "update_throughput_avg": 1243.1,
+            "insert_throughput_avg": 3965.54,
+            "read_throughput_avg": 44742.66,
+            "scan_throughput_avg": 0.0,
+            "read_modify_write_throughput_avg": 0.0,
+            "throughput_avg": 49951.31,
+            "update_latency_avg": 0.0,
+            "update_latency_p99": 0.0,
+            "insert_latency_avg": 0.0,
+            "insert_latency_p99": 0.0,
+            "read_latency_avg": 0.0,
+            "latency_avg": 0.0,
+            "read_latency_p99": 0.0,
+            "latency_p99": 0.0,
+            "scan_latency_avg": 0.0,
+            "scan_latency_p99": 0.0,
+            "read_modify_write_latency_avg": 0.0,
+            "read_modify_write_latency_p99": 0.0
+        }
+    }
+]

@@ -1,0 +1,7 @@
+Mon 17:25 START f1_ycsb_rerun
+Mon 18:10 OK f1_ycsb_rerun
+Mon 18:10 START f2_twitter_same
+Mon 19:19 OK f2_twitter_same
+Mon 19:19 START f3_fs_all
+Mon 19:42 OK f3_fs_all
+Mon 19:42 ALL DONE
